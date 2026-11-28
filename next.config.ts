@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
   experimental: {
     agentUpgrade: "security",
   },
+  output: "export",
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
